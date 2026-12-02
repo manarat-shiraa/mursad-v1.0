@@ -1,0 +1,11 @@
+{
+  "id": "D-001",
+  "timestamp": "2026-11-16T09:00:00Z",
+  "source": "splunk",
+  "source_type": "endpoint",
+  "host": "FILE-SRV",
+  "user": "omar",
+  "src_ip": "10.0.2.10",
+  "rule_name": "LSASS Memory Access",
+  "raw_log": "EventCode=10 TargetImage=lsass.exe SourceImage=C:\\Users\\omar\\Downloads\\procdump64.exe GrantedAccess=0x1fffff"
+}

@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+# frontend/dist يُرفع عمداً: الواجهة جاهزة فما يحتاج المقيّم Node.js
+.DS_Store
+venv/
+.venv/
+~$*
+data/incident_state.json
+backend/.venv/
+tools/eval_results.json
+tools/eval_results.html
+tools/eval_progress.json
+# tools/eval_history/ يُرفع عمداً: سجل التقييمات يظهر في تبويب «تقييم الذكاء الاصطناعي» ويثبت التحسّن
+frontend/node_modules/
+*.log
+Thumbs.db
+.vscode/
+.idea/
+tools/fallback_results.json

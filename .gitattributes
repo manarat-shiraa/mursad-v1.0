@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
+# سكربتات Windows لازم تكون CRLF، وسكربتات Linux/macOS لازم LF، مهما كان نظام اللي يرفع
 * text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+*.png binary
+*.docx binary

@@ -1,0 +1,11 @@
+{
+  "search_name": "Outbound Connection to Known Malicious IP",
+  "result": {
+    "_time": "2026-11-16T09:20:00Z",
+    "host": "PC-SALES-03",
+    "user": "fatima",
+    "src_ip": "10.0.1.23",
+    "dest_ip": "185.220.101.4",
+    "_raw": "fw action=allowed src=10.0.1.23 dst=185.220.101.4:443 app=ssl bytes_out=48213"
+  }
+}
